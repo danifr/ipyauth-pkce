@@ -58,7 +58,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/danifr/ipyauth-pkce"
+Homepage = "https://danifr.github.io/ipyauth-pkce/"
 Repository = "https://github.com/danifr/ipyauth-pkce"
 Issues = "https://github.com/danifr/ipyauth-pkce/issues"
 Changelog = "https://github.com/danifr/ipyauth-pkce/releases"
