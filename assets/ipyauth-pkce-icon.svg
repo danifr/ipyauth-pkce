@@ -1,22 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="ipyauth-pkce">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7.2 23.2 81.6 81.6" width="128" height="128" role="img" aria-label="ipyauth-pkce">
   <title>ipyauth-pkce</title>
   <defs>
-    <path id="ring" fill-rule="evenodd" d="M2 64 A36 10 0 1 0 74 64 A36 10 0 1 0 2 64 Z M12.05 64 A25.95 4.97 0 1 1 63.95 64 A25.95 4.97 0 1 1 12.05 64 Z"/>
-    <clipPath id="front"><rect x="0" y="64" width="80" height="20"/></clipPath>
-    <clipPath id="planet"><circle cx="38" cy="64" r="20"/></clipPath>
+    <path id="ring" fill-rule="evenodd" d="M2 64 A36 10 0 1 0 74 64 A36 10 0 1 0 2 64 Z M14 64 A24 3.4 0 1 1 62 64 A24 3.4 0 1 1 14 64 Z"/>
+    <clipPath id="ring-front"><rect x="0" y="64" width="80" height="20"/></clipPath>
+    <clipPath id="planet-shade"><rect x="0" y="70" width="80" height="40" transform="rotate(-35 38 64)"/></clipPath>
+    <clipPath id="key-inner"><path d="M50 59.6 H86.4 V68.4 H83.4 V78.4 H71.6 V68.4 H50 Z"/></clipPath>
   </defs>
-  <g transform="translate(7.5 0)">
-  <path d="M58 64 H104 M88 64 V80 M100 64 V76" fill="none" stroke="#4E4E4E" stroke-width="10" stroke-linecap="round"/>
-  <g transform="rotate(-20 38 64)">
-    <use href="#ring" fill="#C2571A"/>
-  </g>
-  <circle cx="38" cy="64" r="20" fill="#767677"/>
-  <g clip-path="url(#planet)" transform="rotate(-20 38 64)" fill="#9E9E9E">
-    <rect x="10" y="48" width="56" height="4"/>
-    <rect x="10" y="77" width="56" height="4"/>
-  </g>
-  <g transform="rotate(-20 38 64)">
-    <use href="#ring" fill="#F37726" clip-path="url(#front)"/>
-  </g>
+  <path d="M50 59.6 H86.4 V68.4 H83.4 V78.4 H71.6 V68.4 H50 Z" fill="#5F5F60" stroke="#5F5F60" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="48.4" y="64" width="39.6" height="16" fill="#424243" clip-path="url(#key-inner)"/>
+  <rect x="61" y="62.7" width="22" height="2.6" rx="1.3" fill="#8A8A8B"/>
+  <use href="#ring" fill="#C2571A" transform="rotate(-35 38 64)"/>
+  <circle cx="38" cy="64" r="20" fill="#5F5F60"/>
+  <circle cx="38" cy="64" r="20" fill="#424243" clip-path="url(#planet-shade)"/>
+  <g transform="rotate(-35 38 64)">
+    <use href="#ring" fill="#F37726" clip-path="url(#ring-front)"/>
   </g>
 </svg>
